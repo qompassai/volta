@@ -49,7 +49,7 @@ fn help_and_version_need_no_config() {
         .output()
         .expect("run");
     assert!(output.status.success());
-    assert!(String::from_utf8_lossy(&output.stdout).contains("2.0.0"));
+    assert!(String::from_utf8_lossy(&output.stdout).contains("0.2.0"));
     let output = Command::new(env!("CARGO_BIN_EXE_volta-delete"))
         .arg("--help")
         .current_dir(&dir)

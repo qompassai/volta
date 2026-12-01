@@ -15,7 +15,7 @@
 
 [package]
 name = "voltactl"
-version = "1.0.0"
+version = "0.1.0"
 edition = "2024"
 authors = ["Matt A. Porter <map@qompass.ai>"]
 description = "Command-line administration tool for the Volta OpenPGP keyserver: bulk key import and key-database regeneration"

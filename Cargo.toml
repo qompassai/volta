@@ -72,7 +72,7 @@ default = []
 
 [package]
 name = "volta"
-version = "1.1.0"
+version = "0.1.0"
 authors = ["Matt A. Porter <map@qompass.ai>"]
 build = "build.rs"
 default-run = "volta"
